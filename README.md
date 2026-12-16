@@ -70,4 +70,10 @@ Practical exercises, Bash scripts and verified technical results will be added p
 - Skills: Bash variables, conditional statements, loops and automation
 - [View Lab 03](labs/03-bash-file-existence-check.md)
 
+### Lab 04 - Linux HTTPS Link Handler Troubleshooting
+
+- Date: December 16, 2026
+- Skills: Linux troubleshooting, MIME associations, root cause analysis, configuration remediation and verification
+- [View Lab 04](labs/04-linux-https-link-troubleshooting.md)
+
 All practical labs are based on commands personally executed and actual results obtained in my Linux home lab.

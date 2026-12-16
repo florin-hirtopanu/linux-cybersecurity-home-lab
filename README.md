@@ -3,6 +3,7 @@
 
 ## About Me
 
+
 My name is Florin Hirtopanu. I am currently studying IT and Cybersecurity at LINK Academy Romania.
 
 I am transitioning into IT, with an interest in GRC, SOC, IT Support and Linux System Administration.
@@ -48,3 +49,25 @@ Practical exercises, Bash scripts and verified technical results will be added p
 ## Professional Profile
 
 [LinkedIn - Florin Hirtopanu](https://www.linkedin.com/in/florin-hirtopanu)
+
+## Completed Practical Labs
+
+### Lab 01 - SSH Configuration File Integrity
+
+- Date: December 9, 2026
+- Skills: SHA-256, file integrity verification, OpenSSH
+- [View Lab 01](labs/01-ssh-file-integrity.md)
+
+### Lab 02 - UFW Firewall Status Verification
+
+- Date: December 9, 2026
+- Skills: Firewall monitoring, network security, traffic policies
+- [View Lab 02](labs/02-ufw-firewall-status.md)
+
+### Lab 03 - Bash System File Existence Check
+
+- Date: December 13, 2026
+- Skills: Bash variables, conditional statements, loops and automation
+- [View Lab 03](labs/03-bash-file-existence-check.md)
+
+All practical labs are based on commands personally executed and actual results obtained in my Linux home lab.

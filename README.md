@@ -76,4 +76,12 @@ Practical exercises, Bash scripts and verified technical results will be added p
 - Skills: Linux troubleshooting, MIME associations, root cause analysis, configuration remediation and verification
 - [View Lab 04](labs/04-linux-https-link-troubleshooting.md)
 
+
+### Lab 05 - Bash System Health Check
+
+- Date: December 19, 2026
+- Skills: Bash scripting, system resource monitoring, systemd service and socket troubleshooting, backup management, syntax validation and regression testing
+- [View Lab 05](labs/05-bash-system-health-check.md)
+- [View Bash Script](labs/system_health_check.sh)
+
 All practical labs are based on commands personally executed and actual results obtained in my Linux home lab.

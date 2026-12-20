@@ -99,3 +99,11 @@ All practical labs are based on commands personally executed and actual results 
 - Skills: Server hardware fundamentals, software RAID status verification, ECC memory verification, filesystem analysis, storage monitoring and power supply diagnostics
 - [View Lab 07](labs/07-linux-server-hardware-storage-diagnostics.md)
 
+
+### Lab 08 - Linux Virtualization Readiness Assessment
+
+- Date: December 20, 2026
+- Skills: Intel VT-x, KVM kernel modules, device permissions, ACL verification, QEMU and virt-manager availability, memory and storage assessment
+- [View Lab 08](labs/08-linux-virtualization-readiness-assessment.md)
+
+

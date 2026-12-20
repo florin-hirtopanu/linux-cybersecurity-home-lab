@@ -85,3 +85,9 @@ Practical exercises, Bash scripts and verified technical results will be added p
 - [View Bash Script](labs/system_health_check.sh)
 
 All practical labs are based on commands personally executed and actual results obtained in my Linux home lab.
+
+### Lab 06 - Linux PC Hardware Inventory and Diagnostics
+
+- Date: December 20, 2026
+- Skills: Hardware inventory, CPU and memory analysis, storage inspection, PCI and USB device identification, kernel driver verification and battery troubleshooting
+- [View Lab 06](labs/06-linux-hardware-inventory-diagnostics.md)

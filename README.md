@@ -91,3 +91,11 @@ All practical labs are based on commands personally executed and actual results 
 - Date: December 20, 2026
 - Skills: Hardware inventory, CPU and memory analysis, storage inspection, PCI and USB device identification, kernel driver verification and battery troubleshooting
 - [View Lab 06](labs/06-linux-hardware-inventory-diagnostics.md)
+
+
+### Lab 07 - Linux Server Hardware and Storage Diagnostics
+
+- Date: December 20, 2026
+- Skills: Server hardware fundamentals, software RAID status verification, ECC memory verification, filesystem analysis, storage monitoring and power supply diagnostics
+- [View Lab 07](labs/07-linux-server-hardware-storage-diagnostics.md)
+

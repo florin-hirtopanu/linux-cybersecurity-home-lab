@@ -107,3 +107,13 @@ All practical labs are based on commands personally executed and actual results 
 - [View Lab 08](labs/08-linux-virtualization-readiness-assessment.md)
 
 
+## Lab 09 - Cloud Identity Security & Incident Investigation
+
+- **Date:** December 21, 2026
+- **Skills:** Authentication log analysis, security event correlation, identity and access management, SOC investigation, Bash reporting and SHA-256 digital evidence integrity.
+- **Results:** 7 simulated security events analyzed, 7 reports generated and 6/6 integrity checks passed.
+
+[View Lab 09](labs/09-cloud-identity-security-incident-investigation.md)
+
+
+

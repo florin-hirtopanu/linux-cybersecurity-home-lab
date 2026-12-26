@@ -116,4 +116,15 @@ All practical labs are based on commands personally executed and actual results 
 [View Lab 09](labs/09-cloud-identity-security-incident-investigation.md)
 
 
+## Education
+
+LINK Academy Romania
+
+- AI Tools for Everyone - Completed (November 9, 2026)
+- GRC & Security Fundamentals - Completed (3400/3400 credits, 100%)
+- Identity & Cloud Security - Completed (2400/2400 credits, 100%)
+- Windows, Linux and Scripting Foundations - In progress
+
+
+
 
